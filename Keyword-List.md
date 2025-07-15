@@ -2,7 +2,7 @@ Existing Keywords:
 
 
 - [Activate Application](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Activate%20Application)
-- [Background App](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Background%20App) *DEPRECATED!!*  use  `Background Application` instead
+- ~~[Background App](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Background%20App) *DEPRECATED!!*  use  `Background Application` instead~~
 - [Background Application](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Background%20Application)
 - [Capture Page Screenshot](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Capture%20Page%20Screenshot)
 - [Clear Text](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Clear%20Text)
