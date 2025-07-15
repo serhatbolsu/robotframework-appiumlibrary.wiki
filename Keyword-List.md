@@ -1,0 +1,122 @@
+Existing Keywords:
+
+
+- [Activate Application](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Activate%20Application)
+- [Background App](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Background%20App) *DEPRECATED!!*  use  `Background Application` instead
+- [Background Application](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Background%20Application)
+- [Capture Page Screenshot](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Capture%20Page%20Screenshot)
+- [Clear Text](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Clear%20Text)
+- [Click A Point](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Click%20A%20Point) *DEPRECATED!!* Since selenium v4, use other keywords.
+- [Click Alert Button](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Click%20Alert%20Button)
+- [Click Button](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Click%20Button) *DEPRECATED!!* in selenium v4, use `Click Element` keyword.
+- [Click Element](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Click%20Element)
+- [Click Element At Coordinates](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Click%20Element%20At%20Coordinates)  *DEPRECATED!!* Since selenium v4, use other keywords.
+- [Click Text](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Click%20Text)
+- [Close All Applications](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Close%20All%20Applications)
+- [Close Application](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Close%20Application)
+- [Delete File](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Delete%20File) Android only
+- [Drag And Drop](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Drag%20And%20Drop)
+- [Element Attribute Should Match](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Element%20Attribute%20Should%20Match) 
+- [Element Name Should Be](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Element%20Name%20Should%20Be)
+- [Element Should Be Disabled](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Element%20Should%20Be%20Disabled)
+- [Element Should Be Enabled](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Element%20Should%20Be%20Enabled)
+- [Element Should Be Visible](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Element%20Should%20Be%20Visible)
+- [Element Should Contain Text](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Element%20Should%20Contain%20Text)
+- [Element Should Not Contain Text](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Element%20Should%20Not%20Contain%20Text) 
+- [Element Text Should Be](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Element%20Text%20Should%20Be)
+- [Element Value Should Be](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Element%20Value%20Should%20Be)
+- [Execute Adb Shell](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Execute%20Adb%20Shell) Android only
+- [Execute Adb Shell Timeout](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Execute%20Adb%20Shell%20Timeout) Android only
+- [Execute Async Script](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Execute%20Async%20Script)
+- [Execute Script](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Execute%20Script)
+- [Flick](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Flick)
+- [Get Activity](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Get%20Activity)
+- [Get Appium SessionId](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Get%20Appium%20SessionId)
+- [Get Appium Timeout](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Get%20Appium%20Timeout)
+- [Get Capability](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Get%20Capability)
+- [Get Contexts](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Get%20Contexts)
+- [Get Current Context](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Get%20Current%20Context)
+- [Get Element Attribute](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Get%20Element%20Attribute)
+- [Get Element Location](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Get%20Element%20Location)
+- [Get Element Rect](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Get%20Element%20Rect)
+- [Get Element Size](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Get%20Element%20Size)
+- [Get Matching Xpath Count](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Get%20Matching%20Xpath%20Count)
+- [Get Network Connection Status](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Get%20Network%20Connection%20Status)
+- [Get Sleep Between Wait Loop](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Get%20Sleep%20Between%20Wait%20Loop)
+- [Get Source](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Get%20Source) 
+- [Get Text](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Get%20Text)
+- [Get Webelement](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Get%20Webelement)
+- [Get Webelement In Webelement](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Get%20Webelement%20In%20Webelement) 
+- [Get Webelements](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Get%20Webelements)
+- [Get Window Height](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Get%20Window%20Height)
+- [Get Window Title](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Get%20Window%20Title )
+- [Get Window Url](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Get%20Window%20Url)
+- [Get Window Width](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Get%20Window%20Width)
+- [Get Windows](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Get%20Windows)
+- [Go Back](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Go%20Back)
+- [Go To Url](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Go%20To%20Url)
+- [Hide Keyboard](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Hide%20Keyboard) "Hides the software keyboard on the device. (optional) In iOS, use `key_name` to press a particular key, ex. `Done`. In Android, no parameters are used.")
+- [Input Password](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Input%20Password)
+- [Input Text](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Input%20Text)
+- [Input Text Into Current Element](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Input%20Text%20Into%20Current%20Element)
+- [Input Value](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Input%20Value) iOS only keyword, input value makes use of set_value
+- [Install App](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Install%20App)
+- [Is Keyboard Shown](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Is%20Keyboard%20Shown) Android only?
+- [Landscape](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Landscape)
+- [Launch Application](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Launch%20Application) *DEPRECATED!!* in selenium v4, use `Activate Application` keyword.
+- [Lock](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Lock) iOS only?
+- [Log Source](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Log%20Source)
+- [Long Press](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Long%20Press) *DEPRECATED!!* Since selenium v4, use other keywords.
+- [Long Press Keycode](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Long%20Press%20Keycode)
+- [Open Application](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Open%20Application)
+- [Open Notifications](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Open%20Notifications) Android only
+- [Page Should Contain Element](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Page%20Should%20Contain%20Element)
+- [Page Should Contain Text](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Page%20Should%20Contain%20Text)
+- [Page Should Not Contain Element](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Page%20Should%20Not%20Contain%20Element)
+- [Page Should Not Contain Text](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Page%20Should%20Not%20Contain%20Text)
+- [Pinch](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Pinch) *DEPRECATED!!* use `Execute Script` instead
+- [Portrait](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Portrait)
+- [Press Keycode](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Press%20Keycode)
+- [Pull File](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Pull%20File) Android only
+- [Pull Folder](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Pull%20Folder) Android only
+- [Push File](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Push%20File) Android only
+- [Quit Application](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Quit%20Application) *DEPRECATED!!* in selenium v4, check `Close Application` keyword.
+- [Register Keyword To Run On Failure](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Register%20Keyword%20To%20Run%20On%20Failure)
+- [Remove Application](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Remove%20Application)
+- [Reset Application](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Reset%20Application) *DEPRECATED!!* in selenium v4, check `Terminate Application` keyword.
+- [Scroll](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Scroll)
+- [Scroll Down](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Scroll%20Down)
+- [Scroll Element Into View](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Scroll%20Element%20Into%20View)
+- [Scroll Up](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Scroll%20Up)
+- [Set Appium Timeout](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Set%20Appium%20Timeout)
+- [Set Location](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Set%20Location)
+- [Set Network Connection Status](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Set%20Network%20Connection%20Status)
+- [Set Sleep Between Wait Loop](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Set%20Sleep%20Between%20Wait%20Loop)
+- [Shake](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Shake)
+- [Start Activity](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Start%20Activity)
+- [Start Screen Recording](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Start%20Screen%20Recording)
+- [Stop Application](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Stop%20Application)
+- [Stop Screen Recording](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Stop%20Screen%20Recording) Android only?
+- [Swipe](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Swipe)
+- [Swipe By Percent](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Swipe%20By%20Percent)
+- [Switch Application](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Switch%20Application)
+- [Switch To Context](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Switch%20To%20Context)
+- [Switch To Frame](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Switch%20To%20Frame)
+- [Switch To Parent Frame](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Switch%20To%20Parent%20Frame)
+- [Switch To Window](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Switch%20To%20Window)
+- [Tap](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Tap) *DEPRECATED!!* Since selenium v4, use `Tap With Positions` keyword.
+- [Tap With Number Of Taps](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Tap%20With%20Number%20Of%20Taps) iOS only?
+- [Tap With Positions](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Tap%20With%20Positions)
+- [Terminate Application](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Terminate%20Application)
+- [Text Should Be Visible](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Text%20Should%20Be%20Visible)
+- [Toggle Touch Id Enrollment](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Toggle%20Touch%20Id%20Enrollment) iOS Simulator
+- [Touch Id](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Touch%20Id) Simulate Touch ID on iOS Simulator
+- [Wait Activity](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Wait%20Activity)
+- [Wait Until Element Is Visible](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Wait%20Until%20Element%20Is%20Visible)
+- [Wait Until Page Contains](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Wait%20Until%20Page%20Contains)
+- [Wait Until Page Contains Element](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Wait%20Until%20Page%20Contains%20Element)
+- [Wait Until Page Does Not Contain](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Wait%20Until%20Page%20Does%20Not%20Contain)
+- [Wait Until Page Does Not Contain Element](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Wait%20Until%20Page%20Does%20Not%20Contain%20Element)
+- [Xpath Should Match X Times](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Xpath%20Should%20Match%20X%20Times)
+- [Zoom](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Zoom)
+
